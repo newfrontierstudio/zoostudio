@@ -1,4 +1,16 @@
-﻿# ZOOstudio 0.9.20（安定版）
+﻿# ZOOstudio の開発は Hermes へ移行します
+
+ZOOstudio の後継として Hermes を公開しました。今後の開発と更新のお知らせは Hermes 側で行います。ZOOstudio の今後の更新はありません。
+
+Hermes は、TVRock も TVTest も要らない、単体で動くスタンドアローンの録画ソフトです。番組表・予約・おすすめは ZOOstudio を引き継ぎ、受信まわりは Rust と px4_drv（WinUSB）の改変版で再構築しています。
+
+設定データの保存先は ZOOstudio と同じため、Hermes をインストールすれば予約と設定がそのまま使えます。移行のための手続きはありません。
+
+Hermes: https://github.com/newfrontierstudio/hermes
+
+---
+
+# ZOOstudio 0.9.20（安定版）
 
 ## 配布更新（2026-11-22）
 - 受信方式の既定を「Studioで直接受信」に変更しました。
